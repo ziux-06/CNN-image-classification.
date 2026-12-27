@@ -132,4 +132,4 @@ The final layer uses a sigmoid activation and produces a value between 0 and 1. 
 
 ## Author
 
-Add your name and contact/profile links here.
+Piyush Sharma 
